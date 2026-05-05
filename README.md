@@ -195,12 +195,9 @@ In a production system, we would tune the classification threshold to maximise r
 
 ## 👤 Author
 
-**[Your Full Name]**  
+REZWAN ISLAM
 Master of Information Technology (Cyber Security)  
 University of Wollongong, Australia  
-📧 [your.email@uow.edu.au]  
-🔗 [linkedin.com/in/yourprofile]  
-💻 [github.com/yourusername]
 
 ---
 
